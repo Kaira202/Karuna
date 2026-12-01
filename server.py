@@ -4,6 +4,9 @@ from pydantic import BaseModel
 from datetime import datetime
 from typing import Optional
 
+from fastapi.responses import FileResponse
+from pathlib import Path
+
 app = FastAPI(title="Karuna Safety Server")
 
 app.add_middleware(
