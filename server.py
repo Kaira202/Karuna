@@ -59,7 +59,7 @@ def get_zone(wbgt: float) -> str:
 
 @app.get("/")
 def root():
-    return {"status": "Karuna server running", "wbgt": latest_data["wbgt"]}
+    return FileResponse(BASE_DIR / "index.html")
 
 @app.post("/data")
 def receive_data(sensor: SensorData):
